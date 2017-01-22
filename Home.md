@@ -1,0 +1,79 @@
+#General use api
+
+##POST /api/v1/users/sign_in
+
+Gets the authtentication token
+
+Params:
+
+* user
+* email
+* password
+
+`curl -H "Content-Type: application/json" -X POST -d '{"user":{"email":"a@a.com", "password":"111111"}}' http://localhost:3000/api/v1/users/sign_in`
+
+##POST /api/v1/users
+
+Registers a new user
+
+Params:
+
+* user
+* email
+* password
+
+`curl -H "Content-Type: application/json" -X POST -d '{"user":{"email":"a@a.com", "password":"Hello1234"}}' http://localhost:3000/api/v1/users`
+
+#Normal users API
+
+##POST /api/v1/klopps/costumer_request
+
+Request klopps to a business
+
+Params:
+
+* user_token
+* user_email
+* business_id
+
+`curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/klopps/costumer_request`
+
+#Api para los comercios
+
+##GET /api/v1/klopps/costumer_requests
+
+Gets the pending requests of the user business
+
+Params:
+
+* user_token
+* user_email
+* business_id
+
+`curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/klopps/costumer_requests`
+
+##POST /api/v1/klopps/redeem
+
+Otorga klopps a un usuario
+
+Params:
+
+* user_token
+* user_email
+* klopp_request_id
+* klopps
+* invoice_number
+
+`curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":3, "klopps":500, "invoice_number":"a4d321h809234f2"}' http://localhost:3000/api/v1/klopps/redeem`
+
+##POST /api/v1/klopps/reject_request
+
+Rechaza una solicitud de Klopps, en caso que un cliente la mande por accidente, por molestar etc...
+
+Params:
+
+* user_token
+* user_email
+* klopp_request_id
+
+`curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":1}' http://localhost:3000/api/v1/klopps/reject_request`
