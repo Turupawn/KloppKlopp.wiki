@@ -1,4 +1,4 @@
-#General use api
+#General use API
 
 ##POST /api/v1/users/sign_in
 
@@ -38,7 +38,7 @@ Params:
 
 `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/klopps/costumer_request`
 
-#Api para los comercios
+#Businesses API
 
 ##GET /api/v1/klopps/costumer_requests
 
@@ -54,7 +54,7 @@ Params:
 
 ##POST /api/v1/klopps/redeem
 
-Otorga klopps a un usuario
+Responds to a klopp request, giving klopps to the user
 
 Params:
 
