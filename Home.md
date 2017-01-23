@@ -26,6 +26,17 @@ Params:
 
 #Normal users API
 
+##Get /api/v1/users/get_businesses
+
+Request all available businesses and how much klopps the current users has available for each business.
+
+Params:
+
+* user_token
+* user_email
+
+`curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pQbsfbr5ntsQbwE5Z67c", "user_email":"a@a.com"}' http://localhost:3000/api/v1/users/get_businesses`
+
 ##POST /api/v1/klopps/costumer_request
 
 Request klopps to a business
