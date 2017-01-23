@@ -66,6 +66,8 @@ Params:
 
 `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/klopps/costumer_requests`
 
+`{"costumer_requests":[{"id":2,"user_id":1,"business_id":1,"state":"pending","created_at":"2017-01-22T19:18:06.813Z","updated_at":"2017-01-22T19:18:06.813Z"}]}`
+
 ##POST /api/v1/klopps/redeem
 
 Responds to a klopp request, giving klopps to the user
