@@ -37,6 +37,9 @@ Params:
 
 `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pQbsfbr5ntsQbwE5Z67c", "user_email":"a@a.com"}' http://localhost:3000/api/v1/users/get_businesses`
 
+Response example
+`{"businesses":[{"business":{"id":1,"name":"A","description":"AA","image":{"url":"/uploads/business/image/1/a.png"},"created_at":"2017-01-16T19:07:27.751Z","updated_at":"2017-01-16T19:43:04.705Z"},"klopps":376},{"business":{"id":2,"name":"B","description":"BBx","image":{"url":"/uploads/business/image/2/rect3578.png"},"created_at":"2017-01-16T20:50:19.649Z","updated_at":"2017-01-16T20:53:53.318Z"},"klopps":0},{"business":{"id":3,"name":"Taco pollo","description":"el taco mas pollo","image":{"url":"/uploads/business/image/3/lolz.png"},"created_at":"2017-01-18T01:55:02.276Z","updated_at":"2017-01-18T01:55:02.276Z"},"klopps":0},{"business":{"id":4,"name":"Mc Donalds","description":"Amalo","image":{"url":"/uploads/business/image/4/ronn.jpg"},"created_at":"2017-01-18T20:51:18.588Z","updated_at":"2017-01-18T20:56:28.759Z"},"klopps":0}]}`
+
 ##POST /api/v1/klopps/costumer_request
 
 Request klopps to a business
