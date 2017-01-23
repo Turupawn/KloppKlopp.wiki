@@ -24,9 +24,15 @@ Request all available businesses and how much klopps the current users has avail
 
 ##GET /api/v1/klopps/costumer_requests
 
-Returns all rewards for a given business
+Returns all klopp requests for a given business
 
 `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pQbsfbr5ntsQbwE5Z67c", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/klopps/costumer_requests`
+
+##GET /api/v1/rewards/costumer_requests
+
+Returns all rewards requests for a given business
+
+`curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pQbsfbr5ntsQbwE5Z67c", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/rewards/costumer_requests`
 
 ##POST /api/v1/klopps/costumer_request
 
@@ -44,14 +50,28 @@ Gets the pending requests of the user business
 
 **Response example:** `{"costumer_requests":[{"id":2,"user_id":1,"business_id":1,"state":"pending","created_at":"2017-01-22T19:18:06.813Z","updated_at":"2017-01-22T19:18:06.813Z"}]}`
 
-##POST /api/v1/klopps/redeem
+##GET /api/v1/klopps/costumer_requests
+
+Gets the pending requests of the user business
+
+**Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "business_id":1}' http://localhost:3000/api/v1/klopps/costumer_requests`
+
+**Response example:** `{"costumer_requests":[{"id":2,"user_id":1,"business_id":1,"state":"pending","created_at":"2017-01-22T19:18:06.813Z","updated_at":"2017-01-22T19:18:06.813Z"}]}`
+
+##POST /api/v1/rewards/redeem
 
 Responds to a klopp request, giving klopps to the user
 
-**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":3, "klopps":500, "invoice_number":"a4d321h809234f2"}' http://localhost:3000/api/v1/klopps/redeem`
+**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "rewards_request_id":3 }' http://localhost:3000/api/v1/rewards/redeem`
 
 ##POST /api/v1/klopps/reject_request
 
 Rejects a klopp request
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":1}' http://localhost:3000/api/v1/klopps/reject_request`
+
+##POST /api/v1/klopps/reject_request
+
+Rejects a reward request
+
+**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "reward_request_id":1}' http://localhost:3000/api/v1/rewards/reject_request`
