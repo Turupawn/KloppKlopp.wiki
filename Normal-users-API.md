@@ -1,5 +1,3 @@
-#Normal users API
-
 ##Get /api/v1/users/get_businesses
 
 Request all available businesses and how much klopps the current users has available for each business.
