@@ -70,7 +70,7 @@ Rejects a klopp request
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":1}' http://localhost:3000/api/v1/klopps/reject_request`
 
-##POST /api/v1/klopps/reject_request
+##POST /api/v1/rewards/reject_request
 
 Rejects a reward request
 
