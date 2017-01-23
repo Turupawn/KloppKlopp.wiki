@@ -18,7 +18,7 @@ Gets the pending requests of the user business
 
 Responds to a klopp request, giving klopps to the user
 
-curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":3, "klopps":169, "invoice_number":"2y42i3u4i234"}' http://localhost:3000/api/v1/klopps/redeem
+**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "klopp_request_id":3, "klopps":169, "invoice_number":"2y42i3u4i234"}' http://localhost:3000/api/v1/klopps/redeem`
 
 ##POST /api/v1/rewards/redeem
 
