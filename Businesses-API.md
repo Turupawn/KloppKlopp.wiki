@@ -24,7 +24,7 @@ Responds to a klopp request, giving klopps to the user
 
 Responds to a reward request, substracting klopps to the user
 
-**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"example@klopp.co", "rewards_request_id":3 }' http://klopp.co/api/v1/rewards/redeem`
+**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"example@klopp.co", "reward_request_id":3 }' http://klopp.co/api/v1/rewards/redeem`
 
 ##POST /api/v1/klopps/reject_request
 
