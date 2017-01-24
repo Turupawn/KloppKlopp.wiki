@@ -22,4 +22,4 @@ Request klopps to a business
 
 Request a reward to a business
 
-**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "business_id":1, "reward_id": 1}' http://localhost:3000/api/v1/rewards/costumer_request`
+**Curl call example:** `curl -H "Content-Type: application/json" -X POST -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"a@a.com", "reward_id": 1}' http://localhost:3000/api/v1/rewards/costumer_request`
