@@ -4,7 +4,7 @@ Gets the pending requests of the user business
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"example@klopp.co"}' http://klopp.co/api/v1/klopps/costumer_requests`
 
-**Response example:** `{"costumer_requests":[{"costumer_request":{"id":1,"user_id":3,"business_id":3,"state":"pending","created_at":"2017-01-24T20:01:02.345Z","updated_at":"2017-01-24T20:01:02.345Z"},"user":{"id":3,"email":"example@klopp.co","created_at":"2017-01-24T19:40:02.608Z","updated_at":"2017-01-24T19:48:10.244Z","authentication_token":null,"business_id":3}}]}`
+**Response example:** `{"costumer_requests":[{"costumer_request":{"id":1,"user_id":3,"business_id":3,"state":"pending","created_at":"2017-01-24T20:01:02.345Z","updated_at":"2017-01-24T20:01:02.345Z"},"user":{"id":3,"email":"example@klopp.co","created_at":"2017-01-24T19:40:02.608Z","updated_at":"2017-01-24T19:48:10.244Z","authentication_token":null,"business_id":3}},{"costumer_request":{"id":2,"user_id":3,"business_id":3,"state":"pending","created_at":"2017-01-24T21:52:14.802Z","updated_at":"2017-01-24T21:52:14.802Z"},"user":{"id":3,"email":"example@klopp.co","created_at":"2017-01-24T19:40:02.608Z","updated_at":"2017-01-24T19:48:10.244Z","authentication_token":null,"business_id":3}}]}`
 
 ##GET /api/v1/rewards/costumer_requests
 
