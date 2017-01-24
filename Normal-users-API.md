@@ -12,6 +12,8 @@ Returns all rewards for a given business.
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pQbsfbr5ntsQbwE5Z67c", "user_email":"example@klopp.co", "business_id": 1}' http://klopp.co/api/v1/users/get_rewards`
 
+**Response example:** `{"rewards":[{"id":1,"name":"Panini","business_id":2,"klopps":250,"image":{"url":"/uploads/reward/image/1/panini.jpg"},"is_active":false,"created_at":"2017-01-21T22:38:23.845Z","updated_at":"2017-01-21T22:38:41.589Z"},{"id":2,"name":"Flan de cafe","business_id":2,"klopps":120,"image":{"url":"/uploads/reward/image/2/flan.jpg"},"is_active":true,"created_at":"2017-01-21T22:39:20.709Z","updated_at":"2017-01-21T22:39:48.475Z"}]}`
+
 ##POST /api/v1/klopps/costumer_request
 
 Request klopps to a business
