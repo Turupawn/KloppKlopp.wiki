@@ -1,6 +1,6 @@
 ##GET /api/v1/klopps/costumer_requests
 
-Gets the pending requests of the user business
+Gets the pending requests of the user business. The state param accepts "pending", "completed", "rejected", "*" and defaults to "pending"
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"example@klopp.co", "state":"pending"}' http://klopp.co/api/v1/klopps/costumer_requests`
 
@@ -8,7 +8,7 @@ Gets the pending requests of the user business
 
 ##GET /api/v1/rewards/costumer_requests
 
-Gets the pending requests of the user business
+Gets the pending requests of the user business. The state param accepts "pending", "completed", "rejected", "*" and defaults to "pending"
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"pUbcjDx4q9JL3zQsjeCc", "user_email":"example@klopp.co", "state":"pending"}' http://klopp.co/api/v1/rewards/costumer_requests`
 
