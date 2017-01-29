@@ -25,7 +25,7 @@ Gets the pending requests of the user business. The state param accepts "pending
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"Hbas4sasQ3DxBc8QHve3", "user_email":"example@klopp.co"}' http://klopp.co/api/v1/rewards/log`
 
-**Response example:** ``
+**Response example:** `{"log":[{"reward_log":{"id":1,"user_id":2,"reward_id":3,"klopps":400,"created_at":"2017-01-29T21:37:39.287Z","updated_at":"2017-01-29T21:37:39.287Z"},"user":{"id":2,"email":"a@a.com","created_at":"2017-01-29T03:58:00.103Z","updated_at":"2017-01-29T05:43:06.283Z","authentication_token":null,"business_id":null,"username":"Tuco"},"reward":{"id":3,"name":"Combo personal","business_id":2,"klopps":400,"image":{"url":"/uploads/reward/image/3/los_pollos_personal.jpg"},"is_active":true,"created_at":"2017-01-29T03:45:27.416Z","updated_at":"2017-01-29T03:45:27.416Z"}}]}`
 
 ##POST /api/v1/klopps/redeem
 
