@@ -14,6 +14,19 @@ Gets the pending requests of the user business. The state param accepts "pending
 
 **Response example:** `{"costumer_requests":[{"costumer_request":{"id":1,"user_id":3,"reward_id":3,"state":"pending","created_at":"2017-01-24T22:25:29.974Z","updated_at":"2017-01-24T22:25:29.974Z"},"reward":{"id":3,"name":"Combo personal","business_id":3,"klopps":400,"image":{"url":"/uploads/reward/image/3/personal.jpg"},"is_active":true,"created_at":"2017-01-24T19:46:39.669Z","updated_at":"2017-01-24T19:46:39.669Z"},"user":{"id":3,"email":"example@klopp.co","created_at":"2017-01-24T19:40:02.608Z","updated_at":"2017-01-24T19:48:10.244Z","authentication_token":null,"business_id":3}},{"costumer_request":{"id":2,"user_id":3,"reward_id":3,"state":"pending","created_at":"2017-01-24T22:25:34.122Z","updated_at":"2017-01-24T22:25:34.122Z"},"reward":{"id":3,"name":"Combo personal","business_id":3,"klopps":400,"image":{"url":"/uploads/reward/image/3/personal.jpg"},"is_active":true,"created_at":"2017-01-24T19:46:39.669Z","updated_at":"2017-01-24T19:46:39.669Z"},"user":{"id":3,"email":"example@klopp.co","created_at":"2017-01-24T19:40:02.608Z","updated_at":"2017-01-24T19:48:10.244Z","authentication_token":null,"business_id":3}}]}`
 
+
+##GET /api/v1/klopps/log
+
+**Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"Hbas4sasQ3DxBc8QHve3", "user_email":"example@klopp.co"}' http://klopp.co/api/v1/klopps/log`
+
+**Response example:** ``
+
+##GET /api/v1/rewards/log
+
+**Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"Hbas4sasQ3DxBc8QHve3", "user_email":"example@klopp.co"}' http://klopp.co/api/v1/rewards/log`
+
+**Response example:** ``
+
 ##POST /api/v1/klopps/redeem
 
 Responds to a klopp request, giving klopps to the user
