@@ -19,7 +19,7 @@ Gets the pending requests of the user business. The state param accepts "pending
 
 **Curl call example:** `curl -H "Content-Type: application/json" -X GET -d '{"user_token":"Hbas4sasQ3DxBc8QHve3", "user_email":"example@klopp.co"}' http://klopp.co/api/v1/klopps/log`
 
-**Response example:** ``
+**Response example:** `{"log":[{"klopp_log":{"id":1,"user_id":2,"business_id":2,"klopps":666,"invoice_number":"holis1234","created_at":"2017-01-29T21:34:51.797Z","updated_at":"2017-01-29T21:34:51.797Z"},"user":{"id":2,"email":"a@a.com","created_at":"2017-01-29T03:58:00.103Z","updated_at":"2017-01-29T05:43:06.283Z","authentication_token":null,"business_id":null,"username":"Tuco"}}]}`
 
 ##GET /api/v1/rewards/log
 
