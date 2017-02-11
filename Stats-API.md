@@ -1,4 +1,4 @@
-##GET /api/v1/stats/dashboards
+##GET /api/v1/stats/dashboard
 
 Gets all the data needed for the dashboard.
 
